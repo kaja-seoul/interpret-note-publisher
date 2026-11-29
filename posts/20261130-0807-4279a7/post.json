@@ -1,0 +1,23 @@
+{
+  "key": "20261130-0807-4279a7",
+  "title": "통역 노트 #033 · 긴 PDF 요약, 질문은 맨 아래에",
+  "series": "통역 노트",
+  "number": 33,
+  "variable": "B",
+  "slot": "08:07",
+  "first_line_len": 24,
+  "text": "긴 PDF 요약, 질문은 맨 아래에 두면 됨\n과제 PDF·긴 기사를 클로드에 넣을 땐 글을 먼저 붙이고 질문은 맨 끝에 쓰면 됨\n\n공식 문서 단어는 near the top임. 긴 문서는 질문·지시보다 위에 두라는 뜻임\n같은 절에 quote … first도 있음. 답하기 전에 관련 부분부터 인용하게 하라는 뜻임\n\n- 글 붙이고 맨 아래에 질문 쓰기\n- 질문 뒤에 이 한 줄 붙이기: \"답하기 전에 이 글에서 근거가 되는 문장을 먼저 그대로 인용해 줘\"\n\n인용된 문장이 진짜 글에 있는지 내가 직접 대조해 볼 수 있음",
+  "reply": "통역 노트 #033 · 출처 ↓\nAnthropic, Claude 공식 문서 Prompting best practices (2026-11-30 확인)\nhttps://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\n인용 위치: Long context prompting 절",
+  "cards": [
+    {
+      "file": "card1.png",
+      "name": "실밸통역사_통역노트033_1of1.png"
+    }
+  ],
+  "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+  "media_id": "18137940988667767",
+  "reply_id": "18090991055696007",
+  "permalink": "https://www.threads.com/@interpret.note/post/DgV-vgMITAU",
+  "posted_at": "2026-11-30T08:11:43.208014+09:00",
+  "followers_before": 33
+}
