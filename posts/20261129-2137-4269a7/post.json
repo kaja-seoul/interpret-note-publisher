@@ -1,0 +1,23 @@
+{
+  "key": "20261129-2137-4269a7",
+  "title": "통역 노트 #032 · 챗GPT Space, 무료 팀원은 못 엶",
+  "series": "통역 노트",
+  "number": 32,
+  "variable": "B",
+  "slot": "21:37",
+  "first_line_len": 22,
+  "text": "챗GPT Space, 무료 팀원은 못 엶\n팀플 발표자료를 Space 링크로 단톡에 올리기 전, 팀원 전원이 플러스 이상인지 먼저 확인하면 됨\n\nSpace는 Library를 대신하는 곳이고, 초대한 사람과 페이지·발표자료를 같이 만듦\n볼 사람 조건은 릴리스 노트에 따로 붙어 있음\n\n- on Free can't open → 무료 계정은 초대받아도 공유 페이지·발표자료가 안 열림\n- Public links → 이번엔 없음. 아무나 여는 링크로 돌아가는 길도 막힘\n\n무료 팀원 몫은 Space 링크 말고 다른 길로 넘겨야 함",
+  "reply": "통역 노트 #032 · 출처 ↓\nOpenAI, ChatGPT 릴리스 노트 (2026-11-20)\nhttps://help.openai.com/en/articles/6825453-chatgpt-release-notes\n2026-11-20 'ChatGPT Space is rolling out to Plus' 항목, 공유 안내 문단(People on Free can't open… / Public links aren't available.)",
+  "cards": [
+    {
+      "file": "card1.png",
+      "name": "실밸통역사_통역노트032_1of1.png"
+    }
+  ],
+  "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+  "media_id": "17881222167635051",
+  "reply_id": "18137880538742465",
+  "permalink": "https://www.threads.com/@interpret.note/post/DgU20gGGw1k",
+  "posted_at": "2026-11-29T21:43:20.296403+09:00",
+  "followers_before": 33
+}
