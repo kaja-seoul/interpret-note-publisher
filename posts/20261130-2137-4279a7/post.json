@@ -1,0 +1,23 @@
+{
+  "key": "20261130-2137-4279a7",
+  "title": "통역 노트 #034 · 챗GPT 학습 끄기, 폰에서 또 안 해도 됨",
+  "series": "통역 노트",
+  "number": 34,
+  "variable": "B",
+  "slot": "21:37",
+  "first_line_len": 24,
+  "text": "챗GPT 학습 끄기, 폰에서 또 안 해도 됨\n노트북에서 한 번 껐으면 지하철에서 폰 앱 설정을 또 뒤질 필요 없음. 같은 계정으로 로그인만 돼 있으면 됨\n\n도움말 속 핵심 구절은 applies to your account임. 기기가 아니라 계정에 붙는 설정이라 across web and mobile 다 적용됨\n- 끄는 곳: Settings → Data controls → Improve the model for everyone\n- 로그인 안 하고 쓰면 이 선택은 그 브라우저에만 남음",
+  "reply": "통역 노트 #034 · 출처 ↓\nOpenAI 도움말, Data controls in ChatGPT (2026-11-30 확인)\nhttps://help.openai.com/en/articles/7730893-data-controls-in-chatgpt\n인용 위치: 설정 끄는 법 절",
+  "cards": [
+    {
+      "file": "card1.png",
+      "name": "실밸통역사_통역노트034_1of1.png"
+    }
+  ],
+  "source_url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
+  "media_id": "18147329419620176",
+  "reply_id": "18653347600061268",
+  "permalink": "https://www.threads.com/@interpret.note/post/DgXb2xjoJFo",
+  "posted_at": "2026-11-30T21:45:26.784686+09:00",
+  "followers_before": 33
+}
