@@ -1,0 +1,23 @@
+{
+  "key": "20261202-2137-4299a7",
+  "title": "통역 노트 #038 · 플러스면 dots 대상 목록에 없음",
+  "series": "통역 노트",
+  "number": 38,
+  "variable": "B",
+  "slot": "21:37",
+  "first_line_len": 19,
+  "text": "플러스면 dots 대상 목록에 없음\n빠뜨린 청구서도 챙겨 승인받고 보내 준다는 챗GPT 상시 비서 dots, 풀리는 곳은 Pro·Business Premium·Enterprise뿐임\nPlus·무료는 이 목록에 없음\n\n조건 하나 더, in eligible markets. 되는 나라도 따로 정해져 있음\n\nPro·Business Premium이면 첫 dot은 추가 요금 없이 포함, 데스크톱 앱이나 PC 브라우저에서 만듦\n만든 뒤엔 폰 챗GPT 앱에서 dot에게 메시지를 보낼 수 있음\n\n확대는 soon이라고만 적혀 있고 날짜·요금제는 없음",
+  "reply": "통역 노트 #038 · 출처 ↓\nOpenAI, Introducing dots (2026-09-29, 11/3 갱신)\nhttps://openai.com/index/introducing-dots/\n인용 위치: 출시 대상 문단(Pro·Business Premium·Enterprise, eligible markets), 첫 dot 포함·만드는 곳 문단, 초기 테스터 청구서 사례",
+  "cards": [
+    {
+      "file": "card1.png",
+      "name": "실밸통역사_통역노트038_1of1.png"
+    }
+  ],
+  "source_url": "https://openai.com/index/introducing-dots/",
+  "media_id": "18483758014112741",
+  "reply_id": "18019069817994355",
+  "permalink": "https://www.threads.com/@interpret.note/post/DgclVvTERUT",
+  "posted_at": "2026-12-02T21:44:30.756204+09:00",
+  "followers_before": 34
+}
