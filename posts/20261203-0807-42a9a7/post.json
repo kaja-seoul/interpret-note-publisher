@@ -1,0 +1,23 @@
+{
+  "key": "20261203-0807-42a9a7",
+  "title": "통역 노트 #039 · 애플워치에서 클로드, 무료도 말로 됨",
+  "series": "통역 노트",
+  "number": 39,
+  "variable": "B",
+  "slot": "08:07",
+  "first_line_len": 20,
+  "text": "애플워치에서 클로드, 무료도 말로 됨\n손 바쁜 등굣길엔 폰 안 꺼내고 손목에 대고 물으면 됨\n\n릴리스 노트 단어는 all plans임. Free 포함 모든 요금제가 대상임\n원문 단어는 voice conversations, 타이핑 말고 말로 주고받는 대화임\n\n함정 하나, 워치에선 일정·미리알림을 읽기만 함\ncan't create or change, 약속 넣어 달라고 해도 새로 안 만들어 줌",
+  "reply": "통역 노트 #039 · 출처 ↓\nAnthropic, Claude 릴리스 노트 (2026-12-01) · Use Claude with iOS apps 도움말\nhttps://support.claude.com/en/articles/12138966-release-notes\n인용 위치: Claude for Apple Watch 항목(all plans), iOS 앱 도움말의 Apple Watch 안내(can't create or change) https://support.claude.com/en/articles/11869619-use-claude-with-ios-apps",
+  "cards": [
+    {
+      "file": "card1.png",
+      "name": "실밸통역사_통역노트039_1of1.png"
+    }
+  ],
+  "source_url": "https://support.claude.com/en/articles/12138966-release-notes",
+  "media_id": "18117749942143655",
+  "reply_id": "17911696914332048",
+  "permalink": "https://www.threads.com/@interpret.note/post/DgdtFSCnVOz",
+  "posted_at": "2026-12-03T08:11:20.464123+09:00",
+  "followers_before": 34
+}
