@@ -1,0 +1,23 @@
+{
+  "key": "20261204-2137-42b9a7",
+  "title": "통역 노트 #042 · 클로드 한 달 회고, 무료도 설정에서 보임",
+  "series": "통역 노트",
+  "number": 42,
+  "variable": "B",
+  "slot": "21:37",
+  "first_line_len": 23,
+  "text": "클로드 한 달 회고, 무료도 설정에서 보임\n자기 전 PC에서 Settings > Wellbeing 열고 Reflect 아래 View 누르면 한 달 동안 뭘 주로 물었는지 나옴\n\n화면 단어 Reflect는 '돌아보다'임. 도움말은 monthly recap이라 부름\n제일 많이 쓴 요일(most active day)·시간·대화 수가 뜸\n\n주제 비율(%), 일별 차트, 습관 관찰도 같이 나옴\n조건은 메모리 켜짐(시크릿 채팅은 빠짐). 팀·기업 요금제는 안 됨\n\n폰 앱은 왼쪽 위 메뉴 → 프로필 사진 → Reflect\n회고는 열 때 만들어지고, 보는 건 사용 한도에 안 들어감",
+  "reply": "통역 노트 #042 · 출처 ↓\nAnthropic, Claude 도움말 'See your monthly recap' (2026-12-04 확인)\nhttps://support.claude.com/en/articles/15672559-see-your-monthly-recap\n인용 위치: 요금제 조건(available to users with Free, Pro, Max, and Ultra plans), 메모리 조건(only appears when memory is turned on) 구절\n변경 기록(2026-11-23, 폰 앱 포함 정식 제공): https://claude.com/changelog/monthly-recap-comes-to-phones",
+  "cards": [
+    {
+      "file": "card1.png",
+      "name": "실밸통역사_통역노트042_1of1.png"
+    }
+  ],
+  "source_url": "https://support.claude.com/en/articles/15672559-see-your-monthly-recap",
+  "media_id": "18104057954086426",
+  "reply_id": "18119851864833013",
+  "permalink": "https://www.threads.com/@interpret.note/post/DghufbsFaye",
+  "posted_at": "2026-12-04T21:40:38.367897+09:00",
+  "followers_before": 35
+}
