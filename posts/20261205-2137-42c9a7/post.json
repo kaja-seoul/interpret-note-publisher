@@ -1,0 +1,23 @@
+{
+  "key": "20261205-2137-42c9a7",
+  "title": "통역 노트 #044 · 챗GPT가 아는 나, 클로드로 옮길 수 있음",
+  "series": "통역 노트",
+  "number": 44,
+  "variable": "B",
+  "slot": "21:37",
+  "first_line_len": 24,
+  "text": "챗GPT가 아는 나, 클로드로 옮길 수 있음\n클로드를 새로 써 볼 때 전공·말투·하는 일을 처음부터 다 다시 적는 수고를 줄이는 기능\n\n도움말 단어는 Start import임. 무료(Free)도 대상이고 웹·데스크톱 앱에서 됨\n\n- 챗GPT에 붙일 문장: 다른 서비스로 옮기려고 해. 네가 나에 대해 저장한 기억을 전부 코드블록 하나에 목록으로 적어 줘\n- 나온 목록을 클로드 Settings > Your Claude(옛 화면은 Settings > Memory) > Start import에 붙이고 Add to memory\n- 넘기기 싫은 민감한 내용은 부탁 문장을 고쳐서 빼면 됨\n\n함정 단어는 experimental임. 실험 기능이라 가져온 내용을 다 반영하진 않을 수 있음",
+  "reply": "통역 노트 #044 · 출처 ↓\nAnthropic, Claude 도움말 'Import and export your memory' (2026-11-02 갱신)\nhttps://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude\n인용 위치: 'Memory imports are available for Free … on the web and Claude Desktop' / 'experimental' 문단, 붙일 문장은 도움말 공식 프롬프트를 줄인 것",
+  "cards": [
+    {
+      "file": "card1.png",
+      "name": "실밸통역사_통역노트044_1of1.png"
+    }
+  ],
+  "source_url": "https://support.claude.com/en/articles/12123587-import-and-export-your-memory-from-claude",
+  "media_id": "18419752390092886",
+  "reply_id": "18222567343361802",
+  "permalink": "https://www.threads.com/@interpret.note/post/DgkT6jTmzKY",
+  "posted_at": "2026-12-05T21:46:12.208061+09:00",
+  "followers_before": 35
+}
