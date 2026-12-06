@@ -1,0 +1,23 @@
+{
+  "key": "20261207-0807-42e9a7",
+  "title": "통역 노트 #047 · 챗GPT로 사이트 만들기, 무료·Go는 안 됨",
+  "series": "통역 노트",
+  "number": 47,
+  "variable": "B",
+  "slot": "08:07",
+  "first_line_len": 25,
+  "text": "챗GPT로 사이트 만들기, 무료·Go는 안 됨\n동아리·모임 소개 페이지를 챗GPT에 시키려면, 내 요금제가 Plus·Pro인지 먼저 보면 됨\n\n요금 페이지 표에서 Sites 줄은 Free·Go가 No, Plus·Pro가 Yes임\n회사·학교 계정(Business·Enterprise·Edu)도 대상이고, 지금은 public beta, 공개 시험판임\n\n- 붙일 문장: @Sites 우리 동아리 소개 사이트 만들어 줘\n- 처음 만들면 나만 봄(회사·학교 계정은 관리자도). 공개는 나중에 따로 고름\n- 되는 범위와 사용 한도는 요금제·지역마다 다를 수 있다는 단서가 붙어 있음",
+  "reply": "[통역 노트] #047 · 출처 ↓\nOpenAI, ChatGPT 요금 페이지·Sites 소개 페이지 (게시 날짜 모름)\nhttps://chatgpt.com/pricing/\n요금표의 Sites 줄(Free·Go No, Plus·Pro Yes)과 Sites 소개 페이지의 public beta·@Sites·처음엔 나만 보기 부분",
+  "cards": [
+    {
+      "file": "card1.png",
+      "name": "실밸통역사_통역노트047_1of1.png"
+    }
+  ],
+  "source_url": "https://chatgpt.com/pricing/",
+  "media_id": "18347003638259944",
+  "reply_id": "17878656834679137",
+  "permalink": "https://www.threads.com/@interpret.note/post/DgoA6sZmaoL",
+  "posted_at": "2026-12-07T08:17:10.453694+09:00",
+  "followers_before": 37
+}
