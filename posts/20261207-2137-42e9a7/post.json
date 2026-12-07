@@ -1,0 +1,23 @@
+{
+  "key": "20261207-2137-42e9a7",
+  "title": "통역 노트 #048 · 시리 AI 한도, 한국은 요금제로 안 늘어남",
+  "series": "통역 노트",
+  "number": 48,
+  "variable": "B",
+  "slot": "21:37",
+  "first_line_len": 24,
+  "text": "시리 AI 한도, 한국은 요금제로 안 늘어남\n시리 AI가 하루 한도에 걸려도, 한국이면 아이클라우드 200GB로 올리는 돈은 아껴도 됨\n\n애플 문서 단어는 daily usage limits, 기기마다 기능별 하루 한도임\n다른 나라에선 iCloud+ 200GB면 최대 2배, 12TB면 최대 20배까지 늘어남\n\n함정 구절은 not available in ... South Korea. 늘려 주는 혜택 목록에서 한국이 빠짐\n- 한도는 매일 자정 무렵 초기화, 남은 건 다음 날로 안 넘어감\n- 한도 넘어도 타이머 맞추기 같은 기본 시리는 됨",
+  "reply": "[통역 노트] #048 · 출처 ↓\nApple, 지원 문서 127901 (2026-11-16)\nhttps://support.apple.com/en-us/127901\n하루 한도 대상 기능·초기화 시각 문단과 iCloud+ 증량 표 아래 제외 국가(South Korea) 줄",
+  "cards": [
+    {
+      "file": "card1.png",
+      "name": "실밸통역사_통역노트048_1of1.png"
+    }
+  ],
+  "source_url": "https://support.apple.com/en-us/127901",
+  "media_id": "17921695074258093",
+  "reply_id": "18483263989139135",
+  "permalink": "https://www.threads.com/@interpret.note/post/Dgpc0MQEZZc",
+  "posted_at": "2026-12-07T21:40:10.883587+09:00",
+  "followers_before": 37
+}
