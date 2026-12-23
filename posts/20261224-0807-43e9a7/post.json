@@ -1,0 +1,18 @@
+{
+  "key": "20261224-0807-43e9a7",
+  "title": "통역 노트 #050 · 챗GPT 구독은 결제한 날 바로 해지함",
+  "series": "통역 노트",
+  "number": 50,
+  "variable": "B",
+  "slot": "08:07",
+  "first_line_len": 21,
+  "text": "챗GPT 구독은 결제한 날 바로 해지함\n\n1) 미국 헬스장 3곳 연구(2006): 월 회원권을 산 사람은 한 번 가는 데 17달러 넘게 낸 셈. 10회권이면 10달러였음\n2) 미국 구독 10종 결제 기록 연구(2025): 카드를 새로 발급받은 달에 해지가 확 늘어남\n3) 챗GPT 도움말: '일반 취소'를 하면 결제한 기간 끝까지 유료 기능을 씀. 다음 결제일 24시간 전까지 해지해야 함\n\n살 때는 자주 쓸 줄 알고, 산 뒤에는 카드가 바뀔 때까지 잊고 지내기 쉬움\n플러스는 월 29,000원이라 1년 잊으면 348,000원임. 앱을 지워도 결제는 안 멈춤\n첫날 해지해 두고, 다음 달 결제는 쓴 횟수로 정함. 한 달에 4번 썼으면 한 번에 7,250원꼴임",
+  "reply": "[통역 노트] #050 · 출처 ↓\nOpenAI 도움말·한국 요금표(2026-12-22 확인) · American Economic Review 2006(헬스장)·2025(구독)\nhttps://help.openai.com/ko-kr/articles/7232927-canceling-your-chatgpt-subscription\n도움말의 구독 취소 문단. 남은 기간을 그대로 쓰는 건 챗GPT만 확인함. 다른 AI는 각 도움말을 봐야 함",
+  "cards": [],
+  "source_url": "https://help.openai.com/ko-kr/articles/7232927-canceling-your-chatgpt-subscription",
+  "media_id": "18066430073534193",
+  "reply_id": "18119137268578525",
+  "permalink": "https://www.threads.com/@interpret.note/post/DhT11NymxAu",
+  "posted_at": "2026-12-24T08:46:50.382489+09:00",
+  "followers_before": 37
+}
