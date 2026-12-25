@@ -699,17 +699,17 @@ def cmd_check(a) -> int:
     if not stuck:
         _note(True, f"{now:%m/%d %H:%M} 남은 '승인' 글 없음")
     # 심장박동: 오늘 그 런이 돌았나 (런 로그 DB가 설정돼 있을 때만)
-    # 런이 끝났을 시각에만 본다(아침 런 06:40 → 07:30~12:00, 저녁 글감 런 20:10 → 21:00~).
-    # GitHub 예약이 몇 시간 늦게 와서 런보다 먼저 돌면 헛경보가 났다(11/9~11/11).
+    # 글쓰기 런이 도는 요일(월·금)의 21시 뒤에만 본다. 없는 런을 찾으면 날마다 헛경보가 난다(12/8~12/24).
     hm = now.hour * 60 + now.minute
-    job = C.RUNLOG_MORNING_JOB if 7 * 60 + 30 <= hm < 12 * 60 else C.RUNLOG_EVENING_JOB if hm >= 21 * 60 else None
+    due = now.weekday() in C.RUNLOG_WRITING_WEEKDAYS and hm >= C.RUNLOG_WRITING_AFTER_MIN
+    job = C.RUNLOG_WRITING_JOB if due else None
     if C.RUNLOG_DS and job:
         try:
             if run_logged(nt, now.date(), job):
                 _note(True, f"{now:%m/%d} {job} 런 로그 있음")
             else:
                 ok = False
-                _note(False, f"{now:%m/%d} {job}이 돌지 않았다(런 로그 없음). 사용량 한도나 오류다. 오늘 글은 쉬거나 '보류' 행을 승인한다")
+                _note(False, f"{now:%m/%d} {job}이 돌지 않았다(런 로그 없음). 사용량 한도나 오류다. 다음 두 글이 비어 있을 수 있으니 본부 채팅에 알린다")
         except Exception as e:
             _note(False, f"런 로그 읽기 실패: {e}")
     # 글 0일 연속 (posts/ 원장)

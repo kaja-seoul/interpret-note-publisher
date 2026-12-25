@@ -16,6 +16,7 @@ import requests
 
 BASE = os.environ.get("THREADS_API_BASE", "https://graph.threads.com/v1.0")
 TIMEOUT = 30
+MEDIA_NOT_FOUND = "4279009"   # error_subcode: 컨테이너를 아직 못 찾음(만든 직후에 잠깐 생긴다)
 
 
 class ThreadsError(RuntimeError):
@@ -155,8 +156,20 @@ class Threads:
             delay = min(delay * 2, 30)
         raise ThreadsError(f"컨테이너 {container_id}가 {max_wait}초 안에 준비되지 않았다")
 
-    def publish(self, container_id: str) -> str:
-        return self._req("POST", f"{self.user_id}/threads_publish", {"creation_id": container_id}, retries=1)["id"]
+    def publish(self, container_id: str, waits: tuple[int, ...] = (20, 40, 60)) -> str:
+        """컨테이너를 게시한다. 방금 만든 컨테이너를 Threads가 아직 못 찾는 때(Media Not Found)만 기다렸다가 다시 한다.
+
+        12/24 08:08에 상태는 FINISHED인데 게시가 이 오류로 거절됐다. 게시되지 않은 것이 분명한 오류라 다시 해도 겹치지 않는다.
+        다른 오류는 이미 올라갔을 수 있어 바로 멈춘다.
+        """
+        for wait in (*waits, None):
+            try:
+                return self._req("POST", f"{self.user_id}/threads_publish", {"creation_id": container_id}, retries=1)["id"]
+            except ThreadsError as e:
+                if wait is None or MEDIA_NOT_FOUND not in str(e):
+                    raise
+                time.sleep(wait)
+        raise AssertionError("닿지 않는 줄")
 
     def permalink(self, media_id: str) -> str:
         body = self._req("GET", media_id, {"fields": "permalink,shortcode"})

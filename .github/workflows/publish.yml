@@ -53,6 +53,7 @@ jobs:
     outputs:
       has_post: ${{ steps.p.outputs.has_post }}
       key: ${{ steps.p.outputs.key }}
+      card_count: ${{ steps.p.outputs.card_count }}
       notices: ${{ steps.p.outputs.notices }}
       dry: ${{ steps.s.outputs.dry }}
       manual: ${{ steps.s.outputs.manual }}
@@ -124,9 +125,10 @@ jobs:
         if: always()
         run: if [ -s notices.txt ]; then cat notices.txt; fi
 
+  # Pages는 카드 이미지를 공개 주소로 여는 데만 쓴다. 카드 없는 글은 건너뛴다(12/24에 Pages 오류로 글만 있는 게시가 막혔다).
   pages:
     needs: prepare
-    if: needs.prepare.outputs.has_post == 'true'
+    if: needs.prepare.outputs.has_post == 'true' && (needs.prepare.outputs.card_count != '0' || vars.NOTES_PAGE == 'true')
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     environment:
@@ -156,7 +158,7 @@ jobs:
 
   post:
     needs: [prepare, pages]
-    if: needs.prepare.outputs.has_post == 'true' && needs.pages.result == 'success'
+    if: ${{ !cancelled() && needs.prepare.outputs.has_post == 'true' && (needs.pages.result == 'success' || needs.prepare.outputs.card_count == '0') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 75
     steps:

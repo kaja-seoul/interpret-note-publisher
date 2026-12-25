@@ -58,12 +58,13 @@ P_MEMO = "메모"
 P_SOURCE = "원문 링크"
 P_TOPIC = "토픽"             # 선택: Threads 토픽 태그 1개 (1~50자, '.'·'&' 금지). 비면 안 단다
 
-# 런 로그 (Notion). 아침·저녁 런이 끝에 1행 쓴다. check가 "오늘 런이 돌았나"(심장박동)를 본다. 비어 있으면 그 검사는 건너뛴다
+# 런 로그 (Notion). 글쓰기 런이 월·금 20:10에 돌고 끝에 1행 쓴다. check가 그날 21시 뒤에 "런이 돌았나"를 본다. 비어 있으면 건너뛴다
 RUNLOG_DS = os.environ.get("NOTION_RUNLOG_DS", "")
 RUNLOG_P_DATE = "날짜"
 RUNLOG_P_JOB = "작업"
-RUNLOG_MORNING_JOB = "아침 런"
-RUNLOG_EVENING_JOB = "저녁 글감 런"
+RUNLOG_WRITING_JOB = "글쓰기 런"
+RUNLOG_WRITING_WEEKDAYS = (0, 4)   # 월, 금 (12/22 v7. 옛 아침 런·저녁 글감 런은 없어졌다)
+RUNLOG_WRITING_AFTER_MIN = 21 * 60
 # 글 0일 연속 (posts/ 원장 기준): 2일째 노랑, 3일째 빨강 "글감 회의 필요"
 
 # 수집함 (Notion). 수집기 v1(collect)이 쓴다. 비어 있으면 collected/digest.md만 만든다

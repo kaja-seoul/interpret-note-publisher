@@ -138,29 +138,28 @@ class HeartbeatAndZeroDayTests(unittest.TestCase):
     def tearDown(self):
         mock.patch.stopall()
 
-    def test_morning_run_logged_is_green(self):
+    def _check_at(self, now, runlog):
         mock.patch.object(cli.C, "RUNLOG_DS", "runlog").start()
-        mock.patch.object(cli, "now_kst", lambda: kst(31, 8, 50)).start()
-        nt = RunLogNotion([], [("2026-10-31", "아침 런")])
+        mock.patch.object(cli, "now_kst", lambda: now).start()
+        nt = RunLogNotion([], runlog)
         mock.patch.object(cli, "notion", lambda: nt).start()
-        ledger(self.tmp, "2026-10-30", "21:37")
-        self.assertEqual(cli.main(["check"]), 0)
+        ledger(self.tmp, "2026-10-29", "08:07")
+        return cli.main(["check"])
 
-    def test_morning_run_missing_is_red(self):
-        mock.patch.object(cli.C, "RUNLOG_DS", "runlog").start()
-        mock.patch.object(cli, "now_kst", lambda: kst(31, 8, 50)).start()
-        nt = RunLogNotion([], [("2026-10-30", "아침 런")])
-        mock.patch.object(cli, "notion", lambda: nt).start()
-        ledger(self.tmp, "2026-10-30", "21:37")
-        self.assertEqual(cli.main(["check"]), 1)
+    def test_morning_never_expects_a_run(self):
+        self.assertEqual(self._check_at(kst(30, 8, 50), []), 0)    # 금요일 아침: 아침 런은 없다
 
-    def test_evening_expects_evening_job(self):
-        mock.patch.object(cli.C, "RUNLOG_DS", "runlog").start()
-        mock.patch.object(cli, "now_kst", lambda: kst(31, 22, 20)).start()
-        nt = RunLogNotion([], [("2026-10-31", "저녁 글감 런")])
-        mock.patch.object(cli, "notion", lambda: nt).start()
-        ledger(self.tmp, "2026-10-31", "08:07")
-        self.assertEqual(cli.main(["check"]), 0)
+    def test_friday_night_with_writing_run_is_green(self):
+        self.assertEqual(self._check_at(kst(30, 22, 20), [("2026-10-30", "글쓰기 런")]), 0)
+
+    def test_friday_night_without_writing_run_is_red(self):
+        self.assertEqual(self._check_at(kst(30, 22, 20), [("2026-10-26", "글쓰기 런")]), 1)
+
+    def test_friday_before_nine_pm_is_quiet(self):
+        self.assertEqual(self._check_at(kst(30, 20, 30), []), 0)
+
+    def test_saturday_night_expects_nothing(self):
+        self.assertEqual(self._check_at(kst(31, 22, 20), []), 0)
 
     def test_no_runlog_configured_skips_heartbeat(self):
         mock.patch.object(cli.C, "RUNLOG_DS", "").start()
